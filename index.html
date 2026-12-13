@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio of a Software Engineering student at UET Taxila: skills, semester projects and contact details.">
+  <title>Ahmad Iqbal | Software Engineering Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER: site title, profile picture (CSS background, top right) and navigation -->
+  <header class="site-header" id="top">
+    <h1 class="site-title">Ahmad Iqbal &ndash; Software Engineering Portfolio</h1>
+    <p class="site-tagline">Software Engineering student at UET Taxila &middot; Web Developer</p>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">
+        <i class="fa-solid fa-bars"></i> Menu
+      </button>
+      <ul id="navList">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="docs/Ahmad_Iqbal_Resume.pdf" target="_blank">Resume</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-toggle" aria-label="Switch between light and dark theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="hero">
+      <div class="hero-text">
+        <h2 class="glow">Hi, I build <span id="typed" aria-live="polite">web apps</span></h2>
+        <p>I design and develop responsive, accessible websites with HTML, CSS and JavaScript. I turn course ideas into working products, and I am open to internships and freelance projects.</p>
+        <p class="hero-actions">
+          <a class="btn btn-primary" href="#contact">Contact me</a>
+          <a class="btn btn-ghost" href="#projects">See my projects</a>
+          <a class="btn btn-ghost" href="docs/Ahmad_Iqbal_Resume.pdf" download>Download resume</a>
+        </p>
+      </div>
+      <figure class="hero-photo">
+        <img src="images/profile.jpeg" alt="Portrait of Ahmad Iqbal" width="260" height="260">
+        <figcaption>Ahmad Iqbal, Software Engineering, UET Taxila</figcaption>
+      </figure>
+    </section>
+
+    <!-- 2. ABOUT ME SECTION -->
+    <section id="about" class="panel">
+      <h2>About me</h2>
+      <p>I am Ahmad Iqbal, a Software Engineering student at UET Taxila with a CGPA of 3.53 out of 4.0. I enjoy building complete applications, from database design to a clean user interface. I work in C++, Java and JavaScript, build front ends with HTML, CSS and React, and manage my code with Git and GitHub.</p>
+
+      <h3>Education</h3>
+      <table class="edu-table">
+        <caption>Academic record</caption>
+        <tbody>
+          <tr><th scope="row">Matric</th><td>1085 / 1100 marks (98.64%)</td></tr>
+          <tr><th scope="row">FSc</th><td>1059 / 1200 marks (88.25%)</td></tr>
+          <tr><th scope="row">BSc Software Engineering</th><td>UET Taxila, CGPA 3.53 / 4.0</td></tr>
+          <tr><th scope="row">Interests</th><td>Web development, database systems, data structures, problem solving</td></tr>
+        </tbody>
+      </table>
+
+      <details class="pricing">
+        <summary>Freelance rates</summary>
+        <p>Landing page: from PKR 15,000</p>
+        <p>Multi-page responsive website: from PKR 40,000</p>
+        <p>Custom web app: quoted per project</p>
+      </details>
+    </section>
+
+    <!-- 3. SKILLS SECTION (student skill cards) -->
+    <section id="skills" class="panel">
+      <h2>Skills</h2>
+      <p>Hover over a card to see what I use each skill for.</p>
+
+      <div class="card-grid">
+        <article class="skill-card" id="card-cpp">
+          <i class="fa-solid fa-code"></i>
+          <h3>C++</h3>
+          <p>Data structures, algorithms and OOP.</p>
+          <label>Proficiency <progress value="85" max="100">85%</progress></label>
+        </article>
+
+        <article class="skill-card" id="card-java">
+          <i class="fa-brands fa-java"></i>
+          <h3>Java</h3>
+          <p>Object-oriented applications and SCD work.</p>
+          <label>Proficiency <progress value="80" max="100">80%</progress></label>
+        </article>
+
+        <article class="skill-card" id="card-html">
+          <i class="fa-brands fa-html5"></i>
+          <h3>HTML5</h3>
+          <p>Semantic structure and SEO-friendly pages.</p>
+          <label>Proficiency <progress value="90" max="100">90%</progress></label>
+        </article>
+
+        <article class="skill-card" id="card-css">
+          <i class="fa-brands fa-css3-alt"></i>
+          <h3>CSS3</h3>
+          <p>Flexbox, Grid, variables and animations.</p>
+          <label>Proficiency <progress value="85" max="100">85%</progress></label>
+        </article>
+
+        <article class="skill-card" id="card-js">
+          <i class="fa-brands fa-js"></i>
+          <h3>JavaScript</h3>
+          <p>DOM scripting and interactive features.</p>
+          <label>Proficiency <progress value="75" max="100">75%</progress></label>
+        </article>
+
+        <article class="skill-card" id="card-react">
+          <i class="fa-brands fa-react"></i>
+          <h3>React</h3>
+          <p>Component-based user interfaces.</p>
+          <label>Proficiency <progress value="70" max="100">70%</progress></label>
+        </article>
+
+        <article class="skill-card" id="card-git">
+          <i class="fa-brands fa-git-alt"></i>
+          <h3>Git &amp; GitHub</h3>
+          <p>Version control and collaboration.</p>
+          <label>Proficiency <progress value="75" max="100">75%</progress></label>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 4. PROJECTS SECTION -->
+    <section id="projects" class="panel">
+      <h2>Semester projects</h2>
+      <p>Two projects from my software engineering courses.</p>
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="database">SCD &amp; DBMS</button>
+        <button class="filter" data-filter="dsa">DSA</button>
+      </div>
+
+      <div class="project-grid">
+        <article class="project" data-category="database">
+          <figure>
+            <video controls preload="metadata" poster="images/bazar.png" width="400" height="250">
+              <source src="videos/bazar-demo.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <figcaption>Bazar: video demo</figcaption>
+          </figure>
+          <h3>Bazar</h3>
+          <p><strong>Courses:</strong> Software Construction &amp; Development (SCD) and Database Management Systems (DBMS). <strong>What I built:</strong> a bazar (marketplace) application backed by a database. <strong>Role:</strong> developer.</p>
+          <p class="tags"><span>Java</span> <span>SQL</span> <span>DBMS</span> <span>SCD</span></p>
+          <a href="https://github.com/ahmadiqbal47" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+
+        <article class="project" data-category="dsa">
+          <figure>
+            <img src="images/phonebook.png" alt="Screenshot of the PhoneBook project" width="400" height="250">
+            <figcaption>PhoneBook: application screenshot</figcaption>
+          </figure>
+          <h3>PhoneBook</h3>
+          <p><strong>Course:</strong> Data Structures and Algorithms (DSA). <strong>What I built:</strong> a phonebook application to add, search and manage contacts using data structures. <strong>Role:</strong> developer.</p>
+          <p class="tags"><span>C++</span> <span>DSA</span></p>
+          <a href="https://github.com/ahmadiqbal47" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ASIDE: related content -->
+  <aside class="panel quick-facts">
+    <h2>Quick facts</h2>
+    <ul>
+      <li><i class="fa-solid fa-location-dot"></i> Wah Cantt, Punjab, Pakistan</li>
+      <li><i class="fa-solid fa-graduation-cap"></i> UET Taxila</li>
+      <li><i class="fa-solid fa-star"></i> CGPA 3.53 / 4.0</li>
+      <li><i class="fa-solid fa-briefcase"></i> Open to internships</li>
+    </ul>
+  </aside>
+
+  <!-- 5. CONTACT SECTION + FOOTER -->
+  <footer id="contact" class="site-footer">
+    <h2>Contact me</h2>
+    <div class="footer-grid">
+      <address>
+        Written by <a href="mailto:itxahmad44@gmail.com">Ahmad Iqbal</a><br>
+        UET Taxila, Taxila, Pakistan<br>
+        <a href="tel:+923116990163">+92 311 6990163</a>
+        <p class="social">
+          <a href="https://github.com/ahmadiqbal47" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </p>
+      </address>
+
+      <form id="contactForm" novalidate>
+        <input type="text" id="name" name="name" placeholder="Your name" required minlength="3">
+        <input type="email" id="email" name="email" placeholder="Your email" required>
+        <textarea id="message" name="message" rows="4" placeholder="Your message" required minlength="10"></textarea>
+        <button type="submit" class="btn btn-primary">Send message</button>
+        <output id="formStatus" for="name email message"></output>
+      </form>
+    </div>
+    <p class="copyright">&copy; <span id="year">2026</span> Ahmad Iqbal. All rights reserved. <a href="#top">Back to top</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
