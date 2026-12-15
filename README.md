@@ -1,6 +1,6 @@
 # Ahmad Iqbal | Software Engineering Portfolio
 
-A responsive, accessible personal portfolio built with plain **HTML, CSS and JavaScript**. No frameworks and no build step. It showcases my skills, semester projects and contact details as a Software Engineering student at UET Taxila.
+A responsive, accessible personal portfolio built with **HTML, CSS and JavaScript** and Bootstrap 5 (loaded from a CDN). No build step. It showcases my skills, semester projects and contact details as a Software Engineering student at UET Taxila.
 
 **Live site:** https://stick7458-alt.github.io/Portfolio/
 
@@ -10,6 +10,8 @@ A responsive, accessible personal portfolio built with plain **HTML, CSS and Jav
 
 - **Responsive layout** using CSS Grid and Flexbox, with a collapsible mobile menu
 - **Dark / light theme** toggle that remembers your choice between visits (and respects your system preference on first load)
+- **Active section highlight**: the navbar link for the section in view (About, Skills, Projects, Contact) is highlighted as you scroll
+- **Justified text** with automatic hyphenation for a clean, even look
 - **Typing effect** in the hero section (disabled automatically for users who prefer reduced motion)
 - **Skill cards** with hover effects, brand-coloured icons and proficiency bars
 - **Project filter** to switch between *All*, *SCD & DBMS* and *DSA* projects
@@ -35,6 +37,7 @@ A responsive, accessible personal portfolio built with plain **HTML, CSS and Jav
 - **HTML5**: semantic structure
 - **CSS3**: custom properties, Grid, Flexbox, media queries, transitions
 - **JavaScript (ES6)**: DOM scripting, `localStorage`, form validation
+- **[Bootstrap 5.3.3](https://getbootstrap.com/)**: layout, components and theming (`data-bs-theme`), loaded from jsDelivr
 - **[Font Awesome 6.5.1](https://fontawesome.com/)**: icons, loaded from cdnjs
 
 ## Project Structure
@@ -94,10 +97,10 @@ Then visit `http://localhost:8000`.
 
 ## Customization
 
-- **Colours**: edit the CSS variables at the top of `style.css` (`--primary`, `--accent`, `--navy`, and the `[data-theme="dark"]` overrides).
+- **Colours**: edit the CSS variables at the top of `style.css` (`--navy`, `--teal`, `--amber`, and the `[data-bs-theme="dark"]` overrides).
 - **Typing phrases**: change the `phrases` array in `script.js`.
-- **Skills**: copy a `<article class="skill-card">` block in `index.html`, give it a unique `id`, and add matching colour rules in `style.css`.
-- **Projects**: copy a `<article class="project">` block and set its `data-category` to `database`, `dsa`, or a new category with a matching filter button.
+- **Skills**: copy a `.col-sm-6.col-lg-4` skill card block in `index.html` and change the title, description and progress-bar width.
+- **Projects**: copy a `<div class="col-md-6 project">` block and set its `data-category` to `database`, `dsa`, or a new category with a matching filter button.
 - **Contact email**: update the `mailto:` links in `index.html` and `script.js`.
 
 ## Deployment (GitHub Pages)

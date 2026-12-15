@@ -39,3 +39,24 @@ html { scroll-behavior:smooth; scroll-padding-top:70px; }
 .form-control:focus { border-color:var(--amber); box-shadow:0 0 0 .2rem rgba(245,179,1,.3); }
 
 @media (prefers-reduced-motion:reduce) { * { transition:none !important; scroll-behavior:auto !important; } }
+
+/* Justified text (hyphenation avoids big gaps) */
+#about p,
+.hero .lead,
+.skill p,
+.project .card-body p {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+}
+.project .card-body p.tags,
+.media-missing,
+#about details p { text-align: left; }
+
+/* Active nav link while scrolling */
+.site-nav .nav-link { border-bottom: 2px solid transparent; transition: color .2s, border-color .2s; }
+.site-nav .nav-link.active {
+  color: var(--amber);
+  font-weight: 700;
+  border-bottom-color: var(--amber);
+}

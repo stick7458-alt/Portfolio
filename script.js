@@ -89,3 +89,26 @@ form.addEventListener("submit", (e) => {
 /* 6. Footer year + open screenshots full size */
 document.getElementById("year").textContent = new Date().getFullYear();
 document.querySelectorAll(".project img").forEach((img) => img.addEventListener("click", () => window.open(img.src, "_blank")));
+
+/* 7. Highlight the nav link of the section currently in view */
+const navLinks = [...document.querySelectorAll('#nav .nav-link[href^="#"]')];
+const navSections = navLinks.map((l) => document.querySelector(l.getAttribute("href")));
+
+function updateActiveLink() {
+  const y = window.scrollY + 120; // offset for the sticky header
+  let current = -1;
+  navSections.forEach((s, i) => { if (s && s.offsetTop <= y) current = i; });
+  // At the very bottom of the page, always highlight the last link (Contact)
+  if (window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) {
+    current = navSections.length - 1;
+  }
+  navLinks.forEach((link, i) => {
+    const on = i === current;
+    link.classList.toggle("active", on);
+    if (on) link.setAttribute("aria-current", "true");
+    else link.removeAttribute("aria-current");
+  });
+}
+window.addEventListener("scroll", updateActiveLink, { passive: true });
+window.addEventListener("resize", updateActiveLink);
+updateActiveLink();
